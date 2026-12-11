@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hffhhf.github.io/project-02-salary-tax-optimizer/sitemap.xml
